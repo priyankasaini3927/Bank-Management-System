@@ -1,14 +1,16 @@
 # 🏦 Bank Management System
 
-A console-based **Bank Management System** developed using C programming. The application allows users to create bank accounts, deposit money, withdraw funds, and check account balances.
+A console-based **Bank Management System** developed using C programming. The application allows users to create bank accounts, deposit money, withdraw funds, and check account balances through an interactive menu-driven interface.
 
-The project demonstrates the practical implementation of structures, functions, pointers, conditional statements, and binary file handling in C.
+The project demonstrates the practical implementation of C programming concepts, including structures, functions, pointers, conditional statements, and binary file handling.
 
 ## 📌 Overview
 
-The Bank Management System is a simple application designed to perform basic banking operations through an interactive, menu-driven interface.
+The Bank Management System provides a simple approach to performing basic banking operations.
 
 It uses C structures to organize account information and binary file handling to store and update account records, allowing data to persist between program executions.
+
+The primary objective of this project is to apply fundamental C programming concepts to a real-world banking scenario.
 
 ## ✨ Key Features
 
@@ -17,8 +19,12 @@ It uses C structures to organize account information and binary file handling to
 - **Withdraw Money:** Withdraw money while checking for sufficient account balance.
 - **Check Balance:** Retrieve the current balance using an account number.
 - **Account Search:** Locate account records using account numbers.
-- **Data Persistence:** Store and update account information using binary file handling.
+- **Data Persistence:** Store and retrieve account information using binary file handling.
 - **Menu-Driven Interface:** Navigate through banking operations using a simple console menu.
+
+## 📸 Application Screenshot
+<img width="428" height="600" alt="image" src="https://github.com/user-attachments/assets/a31de909-3145-46d4-a3c8-ce788da5d7e4" />
+
 
 ## ⚙️ How It Works
 
@@ -36,9 +42,9 @@ The application follows a simple workflow:
 ### 1. Create New Account
 
 - Enter the account holder's name.
-- Provide a unique account number.
-- Initialize the account balance to zero.
-- Store the account information in the data file.
+- Provide an account number.
+- Initialize the account balance.
+- Store account information in the data file.
 
 ### 2. Deposit Money
 
@@ -79,8 +85,12 @@ The application follows a simple workflow:
 Bank-Management-System/
 │
 ├── README.md
+├── Bank_management_system.c
 │
-└── Bank_management_system.c
+└── screenshots/
+    ├── main-menu.png
+    ├── account-creation.png
+    └── transactions.png
 ```
 
 **Generated at Runtime:**
@@ -89,19 +99,13 @@ Bank-Management-System/
 account.dat
 ```
 
-This binary file stores account information, including:
-
-- Account holder's name
-- Account number
-- Account balance
-
-The file is created when the first account is registered.
+This binary file stores account information, including account holder details, account number, and account balance.
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-Make sure you have:
+Before running the application, ensure that you have:
 
 - GCC compiler or any compatible C compiler.
 - A terminal or command-line interface.
@@ -143,7 +147,7 @@ bank.exe
 
 ## 💻 Application Menu
 
-The application provides the following menu options:
+The application provides the following banking operations:
 
 | Option | Operation |
 |---|---|
@@ -169,7 +173,7 @@ The following standard library functions are used:
 
 **Data File:** `account.dat`
 
-The application uses binary file operations to maintain account information between executions.
+Binary file handling allows account information to remain available between program executions.
 
 ## 📚 C Programming Concepts Implemented
 
@@ -191,12 +195,12 @@ This project demonstrates practical implementation of:
 Potential enhancements for future versions include:
 
 - Account authentication using PIN or password.
-- Input validation and improved error handling.
+- Improved input validation and error handling.
 - Duplicate account number detection.
 - Transaction history management.
 - Support for multiple account types.
 - Account holder details modification.
-- Improved menu interface.
+- Improved user interface.
 - Database integration for scalable data management.
 
 ## 🎯 Learning Outcomes
@@ -222,3 +226,5 @@ GitHub: [@priyankasaini3927](https://github.com/priyankasaini3927)
 ---
 
 ⭐ If you find this project useful, consider giving the repository a star!
+
+**Note:** This project is developed for educational purposes.
